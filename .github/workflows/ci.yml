@@ -26,7 +26,7 @@ jobs:
 
     - name: Run Preprocessing Automation Test
       run: |
-        python preprocessing/automate_Haidar.py
+        python preprocessing/namadataset_preprocessing/automate_Haidar.py
 
     - name: Run Model Training Automation Test
       run: |
